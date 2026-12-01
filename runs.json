@@ -1,5 +1,35 @@
 [
   {
+    "name": "Morning Weight Training",
+    "type": "WeightTraining",
+    "sport_type": "WeightTraining",
+    "start_date_local": "2026-12-01T08:17:10Z",
+    "distance": 0,
+    "moving_time": 1247,
+    "elapsed_time": 1247,
+    "average_heartrate": 101.4,
+    "location_city": null,
+    "weather": null
+  },
+  {
+    "name": "Morning Run",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date_local": "2026-12-01T07:54:54Z",
+    "distance": 2033.3,
+    "moving_time": 1000,
+    "elapsed_time": 1061,
+    "average_heartrate": 136.9,
+    "location_city": "Tierps kommun",
+    "weather": {
+      "temp": 3,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04d",
+      "wind": 5
+    }
+  },
+  {
     "name": "Afternoon Ride",
     "type": "Ride",
     "sport_type": "Ride",
