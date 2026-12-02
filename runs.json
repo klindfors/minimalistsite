@@ -1,5 +1,23 @@
 [
   {
+    "name": "Afternoon Run",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date_local": "2026-12-01T13:32:43Z",
+    "distance": 1432,
+    "moving_time": 728,
+    "elapsed_time": 776,
+    "average_heartrate": 136,
+    "location_city": "Tierps kommun",
+    "weather": {
+      "temp": 3,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04d",
+      "wind": 5
+    }
+  },
+  {
     "name": "Morning Weight Training",
     "type": "WeightTraining",
     "sport_type": "WeightTraining",
