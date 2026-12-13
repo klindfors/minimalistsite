@@ -1,5 +1,35 @@
 [
   {
+    "name": "Lunch Run",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date_local": "2026-12-13T12:08:42Z",
+    "distance": 1197.7,
+    "moving_time": 583,
+    "elapsed_time": 866,
+    "average_heartrate": 139.1,
+    "location_city": "Stockholm",
+    "weather": {
+      "temp": -1,
+      "main": "Snow",
+      "description": "snow",
+      "icon": "13d",
+      "wind": 3
+    }
+  },
+  {
+    "name": "Lunch Weight Training",
+    "type": "WeightTraining",
+    "sport_type": "WeightTraining",
+    "start_date_local": "2026-12-13T11:25:28Z",
+    "distance": 0,
+    "moving_time": 1178,
+    "elapsed_time": 1178,
+    "average_heartrate": 109.2,
+    "location_city": null,
+    "weather": null
+  },
+  {
     "name": "Afternoon Run",
     "type": "Run",
     "sport_type": "Run",
