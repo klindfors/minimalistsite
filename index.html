@@ -10,7 +10,7 @@
     <style>
         
         @import url('https://fonts.googleapis.com/css2?family=Square+Peg&family=Lora&display=swap');
- 
+
         body {/* scrappar #fff0ea;
             testar #fff4ef
             testar: #f4f2f0
@@ -28,7 +28,7 @@
         .container {
             text-align: center;
         }
- 
+
             .kportrait {
                   width: clamp(167px, 10vw, 300px); /* scale the pic */
                   aspect-ratio: 1 / 1;             /* circle */
@@ -43,7 +43,7 @@
             }
 
       
- 
+
         h1 {
             font-size: 5em;
             color: #1c1212;
@@ -53,6 +53,7 @@
             font-family: 'Square Peg', serif; 
             font-display: swap; /* render fast */
         }
+
         p{color: #1c1212;
             margin-bottom: 0px;
             margin-top: 10px;
@@ -60,6 +61,7 @@
             font-family: 'Lora', serif; 
             transform: translateY(-17%);
             font-display: swap; /* render fast */}
+
             .accent {
                 color: #E68A7A; /* warm peach accent */
                 font-weight: 500;
@@ -74,6 +76,7 @@
             justify-content: center;
             gap: 10px;
 }
+
 .social-button {
     display: inline-flex;
     justify-content: center;
@@ -86,21 +89,22 @@
     transition: transform 0.2s, box-shadow 0.2s;
     transform: scale(0.8);
 }
- 
+
 .social-button:hover {
     transform: scale(0.9);
     box-shadow: 0 8px 15px rgba(0,0,0,0.2);
 }
+
 .social-button img {
     width: 35px;
     height: 35px;
     filter: invert(100%);
 }
- 
+
     a:link {
       color: #913434; 
       text-decoration:none;
- 
+
       
         }
     a:hover{
@@ -108,29 +112,28 @@
        
     }
 
- 
     a:visited {
       color: #572a2a; 
         }
- 
+
     #projects {
         padding: 0 20px 80px;
         margin-top: min(60px, 270px - 50vh);
         scroll-margin-top: 40px;
     }
- 
+
     .projects {
         max-width: 620px;
         margin: 48px auto 0;
         display: grid;
         gap: 48px;
     }
- 
+
     .project .meta {
         font-size: 0.9em;
         color: #6b4a4a;
     }
- 
+
     .project a {
         text-decoration: underline;
         text-underline-offset: 3px;
@@ -167,13 +170,13 @@
     </div>
 </div>
 </main>
- 
+
 <section id="projects">
     <h2>My projects</h2>
     <div class="projects">
         <article class="project">
             <h3>Lil activity log</h3>
-            <p>An activity log with a semi-analogue design, focusing consistency over time rather than performance metrics. Sums the weather and daytimes of the activities for the month on a post-it note.</p>
+            <p>An activity log with a semi-analogue design, focusing on consistency over time rather than performance metrics. Sums the weather and daytimes of the activities for the month on a post-it note.</p>
             <p class="meta">JavaScript, GitHub Actions · <a href="/running">Live demo</a> · <a href="https://github.com/klindfors/minimalistsite">GitHub</a></p>
         </article>
         <article class="project">
@@ -183,7 +186,7 @@
         </article>
         <article class="project">
             <h3>kimLox</h3>
-            <p>My own dialect of the Lox language, for simulating a river systems with dams, precipitation and differing water retention of terrain types. Started during my exchange semester at Macquarie University, Sydney. A year later I came back to fix bugs and add a visualisation with JavaFX.</p>
+            <p>My own dialect of the Lox language, for simulating river systems with dams, precipitation and differing water retention of terrain types. Started during my exchange semester at Macquarie University, Sydney. A year later I added a visualisation with JavaFX.</p>
             <p class="meta">Java, JavaFX, Maven · <a href="https://github.com/klindfors/kimLox">GitHub</a></p>
         </article>
     </div>
