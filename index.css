@@ -1,0 +1,200 @@
+   @import url('https://fonts.googleapis.com/css2?family=Square+Peg&family=Lora&family=Courier+Prime&display=swap');
+
+        body {/* scrappar #fff0ea;
+            testar #fff4ef
+            testar: #f4f2f0
+            testar: #fff7f2*/
+            background-color: #fff0ea;
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif; 
+        }
+        .hero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            text-align: center;
+        }
+
+            .kportrait {
+                  width: clamp(167px, 10vw, 300px); /* scale the pic */
+                  aspect-ratio: 1 / 1;             /* circle */
+                  border-radius: 50%;
+                  object-fit: cover;
+                  object-position: center;
+                  overflow: hidden;
+                  margin-bottom: 5px;
+                  border: 0.34em solid #1c1212;
+                  transition: transform 0.3s ease;
+                  box-shadow: none;
+            }
+
+      
+
+        h1 {
+            font-size: 5em;
+            color: #1c1212;
+            margin-bottom: 0px;
+            margin-top: 0px;
+            padding-bottom: 0px;
+            font-family: 'Square Peg', serif; 
+            font-display: swap; /* render fast */
+        }
+
+        p{color: #1c1212;
+            margin-bottom: 0px;
+            margin-top: 10px;
+            line-height: 1.55em;
+            font-family: 'Lora', serif; 
+            transform: translateY(-17%);
+            font-display: swap; /* render fast */}
+
+            .accent {
+                color: #E68A7A; /* warm peach accent */
+                font-weight: 500;
+                letter-spacing: 0.3px;
+            }
+                    
+        
+        
+        .social-buttons {
+            margin-top: 8px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+}
+
+.social-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #361c1c;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    transform: scale(0.8);
+}
+
+.social-button:hover {
+    transform: scale(0.9);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.social-button img {
+    width: 35px;
+    height: 35px;
+    filter: invert(100%);
+}
+
+    a:link {
+      color: #913434; 
+      text-decoration:none;
+
+      
+        }
+    a:hover{
+        text-decoration: underline;
+       
+    }
+
+    a:visited {
+      color: #572a2a; 
+        }
+
+    #projects {
+        padding: 0 20px 80px;
+        margin-top: min(60px, 270px - 50vh);
+        scroll-margin-top: 40px;
+    }
+
+    h2, .project h3 {
+        width: fit-content;
+        margin: 0 auto;
+        padding: 0.32em 0.7em 0.22em;
+        font-family: 'Courier Prime', 'Courier New', Courier, monospace;
+        font-weight: 400;
+        line-height: 1;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: #1c1212;
+        background-color: #fff;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+
+    .projects {
+        --line: 34px;
+        max-width: 620px;
+        margin: 48px auto 0;
+        display: grid;
+        gap: 48px;
+    }
+
+    .project {
+        position: relative;
+        background-color: #faf6f0;
+        background-image: repeating-linear-gradient(
+            transparent,
+            transparent calc(var(--line) - 1px),
+            #e8d5c4 calc(var(--line) - 1px),
+            #e8d5c4 var(--line)
+        );
+        border-radius: 5px;
+        padding: var(--line) 28px var(--line) 50px;
+        box-shadow: 0 9px 10px -5px rgba(0, 0, 0, 0.2);
+    }
+
+    .project::before {
+        content: '';
+        position: absolute;
+        left: calc(var(--line) * 0.8);
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background-color: #e8a5a5;
+    }
+
+    .project h3 {
+        font-size: 1.1em;
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        white-space: nowrap;
+    }
+
+    .project p {
+        position: relative;
+        top: 5px;
+        transform: none;
+        margin: 0;
+        line-height: var(--line);
+    }
+
+    .project .meta {
+        font-size: 0.9em;
+        color: #6b4a4a;
+    }
+
+    .project a {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    @media (max-width: 500px) {
+        .project {
+            padding-left: 36px;
+            padding-right: 18px;
+        }
+
+        .project::before {
+            left: calc(var(--line) * 0.65);
+        }
+    }
