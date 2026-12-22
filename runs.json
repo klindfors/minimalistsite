@@ -3,6 +3,24 @@
     "name": "Afternoon Run",
     "type": "Run",
     "sport_type": "Run",
+    "start_date_local": "2026-12-22T13:59:57Z",
+    "distance": 3315.2,
+    "moving_time": 1613,
+    "elapsed_time": 1638,
+    "average_heartrate": 139,
+    "location_city": "Haparanda kommun",
+    "weather": {
+      "temp": -10,
+      "main": "Clouds",
+      "description": "broken clouds",
+      "icon": "04n",
+      "wind": 0
+    }
+  },
+  {
+    "name": "Afternoon Run",
+    "type": "Run",
+    "sport_type": "Run",
     "start_date_local": "2026-12-19T17:26:10Z",
     "distance": 3475.8,
     "moving_time": 1674,
@@ -483,24 +501,6 @@
       "description": "scattered clouds",
       "icon": "03d",
       "wind": 5
-    }
-  },
-  {
-    "name": "Morning Run",
-    "type": "Run",
-    "sport_type": "Run",
-    "start_date_local": "2026-09-16T10:09:25Z",
-    "distance": 8110.6,
-    "moving_time": 3737,
-    "elapsed_time": 3767,
-    "average_heartrate": 147.3,
-    "location_city": "Stockholm",
-    "weather": {
-      "temp": 16,
-      "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04d",
-      "wind": 4
     }
   }
 ]
