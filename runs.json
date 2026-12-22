@@ -1,5 +1,29 @@
 [
   {
+    "name": "Afternoon Weight Training",
+    "type": "WeightTraining",
+    "sport_type": "WeightTraining",
+    "start_date_local": "2026-12-22T17:28:17Z",
+    "distance": 0,
+    "moving_time": 1978,
+    "elapsed_time": 1978,
+    "average_heartrate": 119.9,
+    "location_city": null,
+    "weather": null
+  },
+  {
+    "name": "Afternoon Run",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date_local": "2026-12-22T16:48:43Z",
+    "distance": 1700,
+    "moving_time": 810,
+    "elapsed_time": 810,
+    "average_heartrate": 144.5,
+    "location_city": null,
+    "weather": null
+  },
+  {
     "name": "Afternoon Run",
     "type": "Run",
     "sport_type": "Run",
@@ -465,42 +489,6 @@
       "description": "overcast clouds",
       "icon": "04d",
       "wind": 4
-    }
-  },
-  {
-    "name": "Afternoon Ride",
-    "type": "Ride",
-    "sport_type": "Ride",
-    "start_date_local": "2026-09-19T16:07:42Z",
-    "distance": 5344.5,
-    "moving_time": 1008,
-    "elapsed_time": 1008,
-    "average_heartrate": 147.3,
-    "location_city": "Stockholm",
-    "weather": {
-      "temp": 18,
-      "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04d",
-      "wind": 6
-    }
-  },
-  {
-    "name": "Lunch Run",
-    "type": "Run",
-    "sport_type": "Run",
-    "start_date_local": "2026-09-18T12:27:28Z",
-    "distance": 3556.6,
-    "moving_time": 1538,
-    "elapsed_time": 1547,
-    "average_heartrate": 146.8,
-    "location_city": "Stockholm",
-    "weather": {
-      "temp": 17,
-      "main": "Clouds",
-      "description": "scattered clouds",
-      "icon": "03d",
-      "wind": 5
     }
   }
 ]
