@@ -1,77 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta name="description" content="Kim Lindfors is a software engineering student focused on technical development driven by design thinking and user-centered design principles.">
-      <meta name="author" content="Kim Lindfors">
-      <meta name="keywords" content="Kim Lindfors, portfolio, LinkedIn, personal website">
-      <title>Kim Lindfors</title>
+    <meta name="description"
+        content="Kim Lindfors is a software engineering student focused on technical development driven by design thinking and user-centered design principles.">
+    <meta name="author" content="Kim Lindfors">
+    <meta name="keywords" content="Kim Lindfors, portfolio, LinkedIn, personal website">
+    <title>Kim Lindfors</title>
     <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
-<main class="hero">
-<div class="container">
-    <img src="kportrait.webp" 
-         alt="Portrait of Kim Lindfors" 
-         class="kportrait">
-    <h1>Kim Lindfors</h1> 
-    
-    <p>Software Development & Interaction Design. <br>
-        
-    I like <a href="#projects">building things</a> and <a href="/running">running</a>.</p>
-<!--Thriving  at the intersection of technical <br> 
+    <main class="hero">
+        <div class="container">
+            <img src="kportrait.webp" alt="Portrait of Kim Lindfors" class="kportrait">
+            <h1>Kim Lindfors</h1>
+
+            <p>Software Development & Interaction Design. <br>
+
+                I like <a href="#projects">building things</a> and <a href="/running">running</a>.</p>
+            <!--Thriving  at the intersection of technical <br> 
         development and design thinking. </br>-->
-    
-    
-   
 
-    <div class="social-buttons">
-        <a class="social-button" href="https://www.linkedin.com/in/kimwl/" target="_blank" rel="noopener">
-            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn">
-        </a>
+            <div class="social-buttons">
+                <a class="social-button" href="https://www.linkedin.com/in/kimwl/" target="_blank" rel="noopener">
+                    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn">
+                </a>
+                <a class="social-button" href="https://github.com/klindfors" target="_blank" rel="noopener">
+                    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub">
+                </a>
 
-        <a class="social-button" href="https://github.com/klindfors" target="_blank" rel="noopener">
-            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub">
-        </a>
+                <a class="social-button" href="mailto:k.lindfors92@gmail.com">
+                    <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons/icons/envelope-fill.svg" alt="Email">
+                </a>
+            </div>
+        </div>
+    </main>
 
-      
-    </div>
-</div>
-</main>
-
-<section id="projects">
-    <script>document.getElementById('projects').classList.add('waiting');</script>
-    <h2>My projects</h2>
-    <div class="projects">
-        <article class="project">
-            <h3>Lil activity log</h3>
-            <p>An activity log with a semi-analogue design, focusing on consistency over time rather than performance metrics. Sums the weather and daytimes of the activities for the month on a post-it note.</p>
-            <p class="meta">JavaScript, GitHub Actions · <a href="/running">Live demo</a> · <a href="https://github.com/klindfors/minimalistsite">GitHub</a></p>
-        </article>
-        <article class="project">
-            <h3>DigiSteg</h3>
-            <p>A web application that helps new SFI students practise digital competencies such as spotting a fake text message. Available in five languages, with instructions read aloud and speech input that runs in the browser. Group hackathon project during the MAID course, on a design brief from Stockholms stad.</p>
-            <p class="meta">Svelte, TypeScript, Whisper · <a href="https://klindfors.github.io/digi-know">Live demo</a> · <a href="https://github.com/klindfors/digi-know">GitHub</a></p>
-        </article>
-        <article class="project">
-            <h3>kimLox</h3>
-            <p>My own dialect of the Lox language, for simulating river systems with dams, precipitation and differing water retention of terrain types. Started during my exchange semester at Macquarie University, Sydney. A year later I added a visualisation with JavaFX.</p>
-            <p class="meta">Java, JavaFX, Maven · <a href="https://github.com/klindfors/kimLox">GitHub</a></p>
-        </article>
-    </div>
-</section>
-<script>
-    const projects = document.getElementById('projects');
-    const show = () => projects.classList.remove('waiting');
-    const canScroll = document.documentElement.scrollHeight > window.innerHeight + 20;
-    if (canScroll && window.scrollY === 0 && !location.hash) {
-        window.addEventListener('scroll', show, { once: true });
-        window.addEventListener('resize', show, { once: true });
-        projects.addEventListener('focusin', show, { once: true });
-    } else {
-        show();
-    }
-</script>
+    <section id="projects">
+        <script>document.getElementById('projects').classList.add('waiting');</script>
+        <h2>My projects</h2>
+        <div class="projects">
+            <article class="project">
+                <h3>Lil activity log</h3>
+                <p>An activity log with a semi-analogue design, focusing on consistency over time rather than
+                    performance metrics. Sums the weather and daytimes of the activities for the month on a post-it
+                    note.</p>
+                <p class="meta">JavaScript, GitHub Actions · <a href="/running">Live demo</a> · <a
+                        href="https://github.com/klindfors/minimalistsite">GitHub</a></p>
+            </article>
+            <article class="project">
+                <h3>DigiSteg</h3>
+                <p>A web application that helps new SFI students practise digital competencies such as spotting a fake
+                    text message. Available in five languages, with instructions read aloud and speech input that runs
+                    in the browser. Group hackathon project during the MAID course, on a design brief from Stockholms
+                    stad.</p>
+                <p class="meta">Svelte, TypeScript, Whisper · <a href="https://klindfors.github.io/digi-know">Live
+                        demo</a> · <a href="https://github.com/klindfors/digi-know">GitHub</a></p>
+            </article>
+            <article class="project">
+                <h3>kimLox</h3>
+                <p>My own dialect of the Lox language, for simulating river systems with dams, precipitation and
+                    differing water retention of terrain types. Started during my exchange semester at Macquarie
+                    University, Sydney. A year later I added a visualisation with JavaFX.</p>
+                <p class="meta">Java, JavaFX, Maven · <a href="https://github.com/klindfors/kimLox">GitHub</a></p>
+            </article>
+        </div>
+    </section>
+    <script>
+        const projects = document.getElementById('projects');
+        const show = () => projects.classList.remove('waiting');
+        const canScroll = document.documentElement.scrollHeight > window.innerHeight + 20;
+        if (canScroll && window.scrollY === 0 && !location.hash) {
+            window.addEventListener('scroll', show, { once: true });
+            window.addEventListener('resize', show, { once: true });
+            projects.addEventListener('focusin', show, { once: true });
+        } else {
+            show();
+        }
+    </script>
 </body>
+
 </html>
