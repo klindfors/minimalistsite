@@ -1,4 +1,4 @@
-   @import url('https://fonts.googleapis.com/css2?family=Square+Peg&family=Lora&family=Courier+Prime&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Square+Peg&family=Lora&family=Courier+Prime&display=swap');
 
         body {/* scrappar #fff0ea;
             testar #fff4ef
@@ -196,5 +196,29 @@
 
         .project::before {
             left: calc(var(--line) * 0.65);
+        }
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    #projects {
+        transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    #projects.waiting {
+        opacity: 0;
+        transform: translateY(40px);
+        pointer-events: none;
+        transition: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+        #projects {
+            transition: none;
         }
     }
