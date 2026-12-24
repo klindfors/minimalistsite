@@ -13,7 +13,18 @@
 </head>
 
 <body>
-    <main class="hero">
+    <nav class="navbar" aria-label="Main">
+        <a class="logo" href="#home">
+            <img src="logoportrait.svg" alt="Kim Lindfors, back to top" width="44" height="44">
+        </a>
+        <div class="nav-links">
+            <a href="#home">home</a>
+            <a href="#projects">projects</a>
+            <a href="#home">about me</a>
+        </div>
+    </nav>
+
+    <main class="hero" id="home">
         <div class="container">
             <img src="kportrait.webp" alt="Portrait of Kim Lindfors" class="kportrait">
             <h1>Kim Lindfors</h1>
@@ -80,6 +91,14 @@
         } else {
             show();
         }
+    </script>
+    <script>
+        const navbar = document.querySelector('.navbar');
+        const heading = document.querySelector('.hero h1');
+        navbar.classList.toggle('visited', document.referrer.startsWith(location.origin));
+        new IntersectionObserver(([entry]) => {
+            navbar.classList.toggle('past', !entry.isIntersecting && entry.boundingClientRect.top < navbar.offsetHeight);
+        }, { rootMargin: `-${navbar.offsetHeight}px 0px 0px` }).observe(heading);
     </script>
 </body>
 
