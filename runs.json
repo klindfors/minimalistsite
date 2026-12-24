@@ -72,6 +72,18 @@
     }
   },
   {
+    "name": "Morning Weight Training",
+    "type": "WeightTraining",
+    "sport_type": "WeightTraining",
+    "start_date_local": "2026-12-17T08:26:48Z",
+    "distance": 0,
+    "moving_time": 409,
+    "elapsed_time": 518,
+    "average_heartrate": 97,
+    "location_city": null,
+    "weather": null
+  },
+  {
     "name": "Lunch Weight Training",
     "type": "WeightTraining",
     "sport_type": "WeightTraining",
@@ -465,24 +477,6 @@
       "description": "few clouds",
       "icon": "02d",
       "wind": 5
-    }
-  },
-  {
-    "name": "Morning Run",
-    "type": "Run",
-    "sport_type": "Run",
-    "start_date_local": "2026-09-27T09:58:47Z",
-    "distance": 11969,
-    "moving_time": 5992,
-    "elapsed_time": 6127,
-    "average_heartrate": 135.2,
-    "location_city": "Stockholm",
-    "weather": {
-      "temp": 11,
-      "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04d",
-      "wind": 3
     }
   }
 ]
