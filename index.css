@@ -214,6 +214,11 @@ h2 {
     .project::before {
         left: calc(var(--line) * 0.65);
     }
+
+    .project .meta {
+    white-space: nowrap;
+    font-size: clamp(0.6em, 3.2vw, 0.85em);
+}
 }
 
 html {
