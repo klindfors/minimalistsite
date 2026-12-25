@@ -355,3 +355,20 @@ html:has(#projects.waiting) {
         transition: none;
     }
 }
+
+.hero-about {
+    min-height: auto;
+    padding: 88px 20px 0;
+}
+
+.about {
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 48px 20px 80px;
+    text-align: left;
+}
+
+.about p {
+    margin-top: 20px;
+    transform: none;
+}

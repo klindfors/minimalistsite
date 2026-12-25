@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Kim Lindfors">
+    <title>About - Kim Lindfors</title>
+    <link rel="stylesheet" href="../index.css">
+
+</head>
+
+<body>
+    <nav class="navbar visited" aria-label="Main">
+        <a class="logo" href="/">
+            <img src="../logoportrait_dbr.svg" alt="Kim Lindfors, home" width="44" height="44">
+        </a>
+        <div class="nav-links">
+            <a href="/#projects">projects</a>
+            <a href="/about/" aria-current="page">about me</a>
+        </div>
+    </nav>
+
+    <main>
+        <div class="hero-about">
+            <div class="container">
+                <img src="../kportrait.webp" alt="Portrait of Kim Lindfors" class="kportrait">
+               
+                <section class="about">
+                    <h2>About me</h2>
+                    <p>I study <strong>Computer and Systems Sciences</strong> at Stockholm University and graduate in
+                        January 2027. My exchange semester was at Macquarie University in Sydney.</p>
+                    <p>I teach programming at Kodcentrum, manage student and teacher computers at a school, and have
+                        been a
+                        teaching assistant in prototyping. I like making things you can try out, on a screen or with
+                        electronics.</p>
+
+                    <p>I'm looking for a <strong>junior developer</strong> role in Stockholm in 2027. You can reach me by
+                        <a href="mailto:k.lindfors92@gmail.com">email</a>.
+                    </p>
+                </section>
+
+
+                <div class="social-buttons">
+                    <a class="social-button" href="https://www.linkedin.com/in/kimwl/" target="_blank" rel="noopener">
+                        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg"
+                            alt="LinkedIn">
+                    </a>
+                    <a class="social-button" href="https://github.com/klindfors" target="_blank" rel="noopener">
+                        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub">
+                    </a>
+
+                    <a class="social-button" href="mailto:k.lindfors92@gmail.com">
+                        <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons/icons/envelope-fill.svg" alt="Email">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+    </main>
+
+    <script>
+        const navbar = document.querySelector('.navbar');
+        const heading = document.querySelector('.hero h1');
+        new IntersectionObserver(([entry]) => {
+            navbar.classList.toggle('past', !entry.isIntersecting && entry.boundingClientRect.top < navbar.offsetHeight);
+        }, { rootMargin: `-${navbar.offsetHeight}px 0px 0px` }).observe(heading);
+    </script>
+</body>
+
+</html>
