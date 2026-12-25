@@ -14,9 +14,11 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: clamp(64px, 10vh, 120px) clamp(20px, 5vw, 80px);
+    box-sizing: border-box;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 64px 20px;
 }
-
 .container {
     text-align: center;
 }
@@ -118,7 +120,7 @@ a:visited {
 
 #projects {
     padding: 0 20px 80px;
-    margin-top: min(60px, 270px - 50vh);
+    margin-top: 0;
     scroll-margin-top: 92px;
 }
 
