@@ -300,9 +300,8 @@ html:has(#projects.waiting) {
     }
 
     .nav-links {
-        flex: 1;
-        justify-content: space-between;
-        gap: 8px;
+        justify-content: flex-end;
+        gap: clamp(16px, 8vw, 40px);
     }
 
     .logo {
