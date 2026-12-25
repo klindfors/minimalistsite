@@ -10,6 +10,7 @@
     <meta name="keywords" content="Kim Lindfors, portfolio, LinkedIn, personal website">
     <title>Kim Lindfors</title>
     <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="polaroid.css">
 </head>
 
 <body>
@@ -18,7 +19,6 @@
             <img src="logoportrait_dbr.svg" alt="Kim Lindfors, back to top" width="44" height="44">
         </a>
         <div class="nav-links">
-            <a href="#home">home</a>
             <a href="#projects">projects</a>
             <a href="#home">about me</a>
         </div>
@@ -56,30 +56,35 @@
         <div class="projects">
             <article class="project">
                 <h3>kimLox</h3>
-                <p class="meta">Java, JavaFX, Maven · <a href="https://github.com/klindfors/kimLox">GitHub</a></p>
-                <p>My own dialect of the Lox language, for simulating river systems with dams, precipitation and
-                    differing water retention of terrain types. Started during my exchange semester at Macquarie
-                    University, Sydney. A year later I added a visualisation with JavaFX.</p>
+                <p class="meta">Java, Interpreters, JavaFX, Maven · <a href="https://github.com/klindfors/kimLox">GitHub</a></p>
+                <p>My own dialect of Robert Nystrom's Lox language, for simulating river systems with dams, precipitation and
+                    water retention of differing terrain types. Started during my exchange semester at Macquarie
+                    University, Sydney. Visualisation with JavaFX.</p>
                 
             </article>
 
             <article class="project">
                 <h3>DigiSteg</h3>
-                <p class="meta">Svelte, TypeScript, Whisper · <a href="https://klindfors.github.io/digi-know">Live
+                <figure class="polaroid">
+    <video src="digisteg_demo.mp4" controls muted playsinline preload="metadata"
+        aria-label="Screen recording of DigiSteg"></video>
+    <figcaption> </figcaption>
+</figure>
+                <p class="meta">Svelte, TypeScript, Whisper, Transformers.js · <a href="https://klindfors.github.io/digi-know">Live
                         demo</a> · <a href="https://github.com/klindfors/digi-know">GitHub</a></p>
                 <p>A web application that helps new SFI students practise digital competencies such as spotting a fake
-                    text message. Available in five languages, with instructions read aloud and speech input that runs
-                    in the browser. Group hackathon project during the MAID course, on a design brief from Stockholms
+                    text message. Available in five languages, with instructions read aloud and Whisper speech input that runs
+                    in the browser. Hackathon project during the MAID course, on a design brief from Stockholms
                     stad.</p>
                 
             </article>
 
             <article class="project">
-                <h3>Lil activity log</h3>
-                <p class="meta">JavaScript, GitHub Actions · <a href="/running">Live demo</a> · <a
+                <h3>Activity log</h3>
+                <p class="meta">JavaScript, Node.js, REST APIs, GitHub Actions · <a href="/running">Live demo</a> · <a
                         href="https://github.com/klindfors/minimalistsite">GitHub</a></p>
                 <p>An activity log with a semi-analogue design, focusing on consistency over time rather than
-                    performance metrics. Sums the weather and daytimes of the activities for the month on a post-it
+                    performance metrics. Synced daily to JSON using Strava's API, via GitHub Actions. Sums the weather and daytimes of the activities for the month on a post-it
                     note.</p>
                 
             </article>

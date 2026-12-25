@@ -126,7 +126,7 @@ a:visited {
 
 
 
-.project h3 {
+.project h3 { /* dymo tag style */
     width: fit-content;
     margin: 0 auto;
     padding: 0.32em 0.7em 0.22em;
@@ -341,3 +341,4 @@ html:has(#projects.waiting) {
         transition: none;
     }
 }
+
