@@ -120,9 +120,11 @@ a:visited {
 
 #projects {
     padding: 0 20px 80px;
-    margin-top: 0;
+    margin-top: min(60px, 270px - 50svh);
     scroll-margin-top: 92px;
 }
+
+
 
 .project h3 {
     width: fit-content;
