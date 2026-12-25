@@ -92,7 +92,6 @@
         const canScroll = document.documentElement.scrollHeight > window.innerHeight + 20;
         if (canScroll && window.scrollY === 0 && !location.hash) {
             window.addEventListener('scroll', show, { once: true });
-            window.addEventListener('resize', show, { once: true });
             projects.addEventListener('focusin', show, { once: true });
         } else {
             show();
