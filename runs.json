@@ -3,6 +3,18 @@
     "name": "Afternoon Weight Training",
     "type": "WeightTraining",
     "sport_type": "WeightTraining",
+    "start_date_local": "2026-12-23T15:59:19Z",
+    "distance": 0,
+    "moving_time": 3155,
+    "elapsed_time": 3155,
+    "average_heartrate": 93.1,
+    "location_city": null,
+    "weather": null
+  },
+  {
+    "name": "Afternoon Weight Training",
+    "type": "WeightTraining",
+    "sport_type": "WeightTraining",
     "start_date_local": "2026-12-22T17:28:17Z",
     "distance": 0,
     "moving_time": 1978,
@@ -58,6 +70,18 @@
       "icon": "09n",
       "wind": 3
     }
+  },
+  {
+    "name": "Morning Weight Training",
+    "type": "WeightTraining",
+    "sport_type": "WeightTraining",
+    "start_date_local": "2026-12-17T08:26:48Z",
+    "distance": 0,
+    "moving_time": 409,
+    "elapsed_time": 518,
+    "average_heartrate": 97,
+    "location_city": null,
+    "weather": null
   },
   {
     "name": "Lunch Weight Training",
@@ -453,42 +477,6 @@
       "description": "few clouds",
       "icon": "02d",
       "wind": 5
-    }
-  },
-  {
-    "name": "Morning Run",
-    "type": "Run",
-    "sport_type": "Run",
-    "start_date_local": "2026-09-27T09:58:47Z",
-    "distance": 11969,
-    "moving_time": 5992,
-    "elapsed_time": 6127,
-    "average_heartrate": 135.2,
-    "location_city": "Stockholm",
-    "weather": {
-      "temp": 11,
-      "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04d",
-      "wind": 3
-    }
-  },
-  {
-    "name": "Afternoon Run",
-    "type": "Run",
-    "sport_type": "Run",
-    "start_date_local": "2026-09-26T13:56:45Z",
-    "distance": 30411.3,
-    "moving_time": 13580,
-    "elapsed_time": 13581,
-    "average_heartrate": 153.8,
-    "location_city": "Lidingö kommun",
-    "weather": {
-      "temp": 15,
-      "main": "Clouds",
-      "description": "overcast clouds",
-      "icon": "04d",
-      "wind": 4
     }
   }
 ]
