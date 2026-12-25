@@ -259,7 +259,7 @@ html:has(#projects.waiting) {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 9px 32px;
+    padding: 4px 32px;
     background-color: #fff0ea;
 }
 
