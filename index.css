@@ -15,6 +15,7 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    padding: clamp(64px, 10vh, 120px) clamp(20px, 5vw, 80px);
 }
 
 .container {
@@ -140,10 +141,10 @@ h2 {
     margin: 0;
     text-align: center;
     font-family: 'Lora', serif;
-    font-size: 1.6em;
+    font-size: 1.2em;
     font-style: italic;
     font-weight: 400;
-    color: #1c1212;
+    color: #6b4a4a;
 }
 
 .projects {
