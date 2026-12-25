@@ -42,6 +42,14 @@
     text-align: left;
 }
 
+.project:has(.polaroid) .meta span {
+    display: block;
+}
+
+.project:has(.polaroid) .meta span + span::before {
+    content: none;
+}
+
 @media (min-width: 501px) {
     .project:has(.polaroid) h3 {
         left: auto;
@@ -61,7 +69,7 @@
     .project:has(.polaroid) {
         display: grid;
         grid-template-columns: minmax(0, 1fr) auto;
-        grid-template-rows: minmax(calc(var(--line) * 6), auto);
+        grid-template-rows: minmax(calc(var(--line) * 5), auto);
         column-gap: 8px;
     }
 
@@ -71,19 +79,14 @@
 
     .project:has(.polaroid) .meta {
         grid-area: 1 / 1;
-        font-size: min(3.6vw, 0.85em);
-        white-space: normal;
-    }
-
-    .project:has(.polaroid) .meta a {
-        white-space: nowrap;
+        left: 0;
     }
 
     .polaroid {
         grid-area: 1 / 2;
         align-self: start;
         float: none;
-        width: min(46vw, 190px);
-        margin: -32px calc(10vw - 24px) 0 0;
+        width: min(42vw, 180px);
+        margin: -32px -28px 0 0;
     }
 }

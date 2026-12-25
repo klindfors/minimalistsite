@@ -203,6 +203,20 @@ h2 {
     text-align: center;
 }
 
+.meta span + span::before {
+    content: '· ';
+}
+
+@media (max-width: 600px) {
+    .meta span:has(a + a) {
+        display: block;
+    }
+
+    .meta span:has(a + a)::before {
+        content: none;
+    }
+}
+
 .project a {
     text-decoration: underline;
     text-underline-offset: 3px;
@@ -219,9 +233,9 @@ h2 {
     }
 
     .project .meta {
-    white-space: nowrap;
-    font-size: clamp(0.6em, 3.2vw, 0.85em);
-}
+        left: -9px;
+        font-size: clamp(0.6em, 3.2vw, 0.85em);
+    }
 }
 
 html {
@@ -341,4 +355,3 @@ html:has(#projects.waiting) {
         transition: none;
     }
 }
-
