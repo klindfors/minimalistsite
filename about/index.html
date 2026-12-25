@@ -11,7 +11,7 @@
 </head>
 
 <body>
-    <nav class="navbar visited" aria-label="Main">
+    <nav class="navbar past visited" aria-label="Main">
         <a class="logo" href="/">
             <img src="../logoportrait_dbr.svg" alt="Kim Lindfors, home" width="44" height="44">
         </a>
@@ -60,13 +60,7 @@
 
     </main>
 
-    <script>
-        const navbar = document.querySelector('.navbar');
-        const heading = document.querySelector('.hero h1');
-        new IntersectionObserver(([entry]) => {
-            navbar.classList.toggle('past', !entry.isIntersecting && entry.boundingClientRect.top < navbar.offsetHeight);
-        }, { rootMargin: `-${navbar.offsetHeight}px 0px 0px` }).observe(heading);
-    </script>
+
 </body>
 
 </html>
